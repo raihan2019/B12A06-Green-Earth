@@ -62,7 +62,7 @@ function renderCategories(plants) {
 function createCategoryItem(text, onClick) {
     const li = document.createElement("li");
     li.textContent = text;
-    li.className = "px-3 py-1 cursor-pointer hover:bg-green-600 hover:text-white font-semibold";
+    li.className = "px-3 py-1 cursor-pointer hover:bg-green-600 hover:text-white font-semibold rounded-lg";
     li.addEventListener("click", onClick);
     return li;
 }
@@ -70,8 +70,8 @@ function createCategoryItem(text, onClick) {
 // Active category style
 function setActiveCategory(activeLi) {
     const allLi = categoryList.querySelectorAll("li");
-    allLi.forEach(li => li.classList.remove("bg-green-600", "text-white"));
-    activeLi.classList.add("bg-green-600", "text-white");
+    allLi.forEach(li => li.classList.remove("bg-green-600", "text-white", "rounded-4xl"));
+    activeLi.classList.add("bg-green-600", "text-white", "rounded-4xl");
 }
 
 // Render Plant Cards
