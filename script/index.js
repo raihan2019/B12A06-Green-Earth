@@ -70,8 +70,8 @@ function createCategoryItem(text, onClick) {
 // Active category style
 function setActiveCategory(activeLi) {
     const allLi = categoryList.querySelectorAll("li");
-    allLi.forEach(li => li.classList.remove("bg-green-600", "text-white", "rounded-4xl"));
-    activeLi.classList.add("bg-green-600", "text-white", "rounded-4xl");
+    allLi.forEach(li => li.classList.remove("bg-green-600", "text-white"));
+    activeLi.classList.add("bg-green-600", "text-white");
 }
 
 // Render Plant Cards
